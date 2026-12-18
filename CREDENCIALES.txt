@@ -1,0 +1,13 @@
+CREDENCIALES - RutaSur Fleet & Service API
+
+BASE DE DATOS (MySQL)
+  Base:     rutasurapi
+  Usuario:  admin
+  Clave:    2026
+  Servidor: localhost  puerto 3306
+
+PANEL DE DJANGO (http://127.0.0.1:8000/admin/)
+  Usuario: admin
+  Clave:   Clave1234!
+
+La API (http://127.0.0.1:8000/api/) no pide usuario ni token.

@@ -1,0 +1,21 @@
+{
+  "client": "Thunder Client",
+  "clientName": "Thunder Client",
+  "version": "1.2",
+  "dateExported": "2026-12-15T12:22:31.000Z",
+  "environmentName": "RutaSur",
+  "_id": "7d671f1c-95a2-4aeb-84a9-32954b5560e5",
+  "name": "RutaSur",
+  "default": true,
+  "global": false,
+  "local": false,
+  "sortNum": 10000,
+  "created": "2026-12-15T12:22:31.000Z",
+  "modified": "2026-12-15T12:22:31.000Z",
+  "data": [
+    {
+      "name": "base_url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ]
+}
